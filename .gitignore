@@ -1,0 +1,13 @@
+**/build/
+**/*.o
+**/*.ko
+**/*.mod
+**/*.mod.c
+**/*.mod.o
+**/.*.cmd
+**/Module.symvers
+**/modules.order
+**/system_calls_demo
+**/dbg
+**/target
+**/portfolio_demo/
