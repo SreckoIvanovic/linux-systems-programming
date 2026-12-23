@@ -84,3 +84,5 @@ These programs were developed as university systems-programming coursework
 and reorganized as a self-contained portfolio collection. Generated binaries,
 submission archives, and instructor demonstration files are intentionally not
 included.
+They were uploaded after the course, one file per commit, so the commit dates
+from March to June 2025 are approximate.
